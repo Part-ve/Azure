@@ -1,0 +1,66 @@
+<!--  
+<p [ngStyle]="{ color: discontinued ? 'red' : 'green', fontWeight: 'bold' }">
+  Product Status ({{ discontinued }}), {{ discontinued ? 'Product is not available' : 'Product is available' }}
+</p>
+ 
+ 
+ 
+<div>
+  <p [ngStyle]="{
+    color: stockCount === 0 ? 'red' : stockCount < 5 ? 'orange' : 'green',
+    fontWeight: 'bold',
+    fontSize: stockCount < 5 ? '18px' : '16px'
+  }">
+    {{ stockCount === 0 ? 'Out of stock' : stockCount < 5 ? 'Only ' + stockCount + ' remaining' : 'Available In Stock' }}
+  </p>
+</div>
+ 
+ 
+ 
+ 
+ 
+ 
+<div>
+  <ul>
+    <li *ngFor="let i of items">
+      <span [ngStyle]="{ color: i.status === 'New' ? 'Orange' : i.status === 'Completed' ? 'blue' : 'purple' }">
+        {{ i.name }} -- {{ i.status }}
+      </span>
+    </li>
+  </ul>
+</div> -->
+ 
+ 
+ 
+ 
+<!-- <div style="border: 2px; background-color: blueviolet; height: auto; width: auto;">
+  <div>
+    <ul>
+      <li *ngFor="let i of items">
+        <span [ngStyle]="{ color: i.status === 'New' ? 'Orange' : i.status === 'Completed' ? 'green' : 'blue' }">
+          {{ i.name }} -- {{ i.status }}
+        </span>
+      </li>
+    </ul>
+  </div>
+</div> -->
+ 
+ 
+<!--  
+<div style="border:2px;background-color: whitesmoke;height: auto;width: auto;">
+    <div>
+    <ul>
+        <li *ngFor="let i of items">
+        <span [ngClass]="{
+            'newitems':i.status==='New',
+            'completeditems':i.status==='Completed',
+            'itemsinprogress':i.status==='InProgress'
+              }">
+            {{i.name}}--{{i.status}}
+            </span>
+        </li>
+    </ul>
+</div>
+</div>
+  -->
+ 

@@ -1,0 +1,13 @@
+.newitems{
+    color:orange;
+        font-size: 22px;
+}
+.completeditems{
+   color:green;
+    font-style: 20px;
+}
+.itemsinprogress{
+     color:blue;
+    font-size: 18px;
+   
+}
